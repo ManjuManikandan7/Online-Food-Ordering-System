@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+</head>
+<body>
+
+<h2>Food Menu</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Food Name</th>
+        <th>Price</th>
+    </tr>
+
+    {% for food in foods %}
+    <tr>
+        <td>{{ food[0] }}</td>
+        <td>{{ food[1] }}</td>
+        <td>₹{{ food[2] }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
